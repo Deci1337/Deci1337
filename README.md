@@ -40,7 +40,7 @@ Agents write most of my code. I write the spec, choose the architecture, review 
 
 At hackathons I lead the team or take frontend, backend or mobile.
 
-Делаю ИИ-агентов, которые забирают у бизнеса рутину.
+Harness engineer
 
 <br>
 
