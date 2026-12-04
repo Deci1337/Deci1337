@@ -42,6 +42,8 @@ At hackathons I lead the team or take frontend, backend or mobile.
 
 Harness engineer
 
+And, hey! Locked in 24/7, putting out burnout fires with coffee.
+
 <br>
 
 <picture>
